@@ -12,5 +12,5 @@ TEST_ACCOUNT_ID = os.getenv("WALLET_TEST_ACCOUNT_ID", "ACC-001")
 TOKEN_TTL_SECONDS = int(os.getenv("WALLET_TOKEN_TTL_SECONDS", "86400"))
 ALLOW_TEST_EXCHANGE = os.getenv(
     "WALLET_ALLOW_TEST_TOKEN_EXCHANGE",
-    "true",
+    "false",
 ).lower() in ("1", "true", "yes", "on")
